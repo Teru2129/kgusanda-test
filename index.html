@@ -400,4 +400,712 @@
       bottom: 10px;
       left: 50%;
       transform: translateX(-50%);
-      background
+      background: rgba(12, 59, 110, 0.78);
+      color: var(--white);
+      font-size: 0.72rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    /* Detail Panel */
+    .detail-panel {
+      background: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .detail-badge {
+      display: inline-block;
+      background: var(--terracotta);
+      color: var(--white);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .detail-panel h3 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .detail-catch {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .detail-body {
+      font-size: 0.88rem;
+      color: var(--text);
+      margin-bottom: 16px;
+    }
+
+    .detail-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .detail-points li {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .detail-points li::before {
+      content: "✦";
+      color: var(--gold);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .detail-memo {
+      margin-top: 16px;
+      background: var(--ivory);
+      border-left: 3px solid var(--navy);
+      padding: 10px 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      border-radius: 0 8px 8px 0;
+    }
+
+    /* Message Section */
+    .message-box {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: 40px 40px 16px 16px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .message-box::before {
+      content: "OPEN CAMPUS MESSAGE";
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      margin-bottom: 10px;
+    }
+
+    .message-box h2 {
+      color: var(--navy);
+      font-size: clamp(1.3rem, 3vw, 1.7rem);
+      margin-bottom: 14px;
+    }
+
+    .message-box p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: rgba(255, 255, 255, 0.8);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.8rem;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-badge">KSC OC</span>
+        <span>はじめての関学 神戸三田</span>
+      </div>
+      <nav>
+        <a href="#access">駅からの行き方</a>
+        <a href="#map">3Dキャンパスマップ</a>
+        <a href="#message">高校生へ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">関西学院大学 神戸三田キャンパス（兵庫県三田市）</div>
+      <h1>はじめての関学。<br>君の「やってみたい」が動き出す場所へ。</h1>
+      <p>
+        スパニッシュ・ミッション・スタイルの美しい洋風校舎と、緑豊かなキャンパスへようこそ。<br>
+        新三田駅からのアクセスと、最初に行ってほしい注目スポット「Spark base」＆「アカデミックコモンズ」を3Dマップでご案内します。
+      </p>
+      <div class="hero-btns">
+        <a href="#map" class="btn btn-primary">3Dマップを見てみる</a>
+        <a href="#access" class="btn btn-outline">駅からの行き方</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Access Section -->
+  <section id="access" class="section">
+    <div class="section-head">
+      <div class="section-label">ACCESS GUIDE</div>
+      <h2 class="section-title">新三田駅からの行き方</h2>
+      <p class="section-desc">初めてでも迷わない3ステップ。バスに揺られて約15分で、赤い瓦屋根のキャンパスが見えてきます。</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 1</span>
+        <h3>JR「新三田駅」で下車</h3>
+        <p>改札を出たら、駅前のバスロータリー（出口を出てすぐ正面）へ向かいましょう。オープンキャンパス当日は案内スタッフがいることも多いです。</p>
+        <div class="step-tip">ポイント：ICカード（ICOCA / Suicaなど）に事前にチャージしておくとスムーズ！</div>
+      </div>
+
+      <div class="step-card">
+        <span class="step-num">STEP 2</span>
+        <h3>神姫バスでキャンパスへ</h3>
+        <p>「関西学院大学（または 関西学院前）」行きの神姫バスに乗車します。乗車時間はおよそ12〜15分ほど。緑の景色を楽しみながら移動できます。</p>
+        <div class="step-tip">ポイント：オープンキャンパス当日は臨時便が出る場合もあるので案内表示をチェック。</div>
+      </div>
+
+      <div class="step-card">
+        <span class="step-num">STEP 3</span>
+        <h3>「関西学院前」で下車</h3>
+        <p>バス停を降りると、クリーム色の外壁と赤い屋根が印象的な正門・時計塔がお出迎え。まずは中央の芝生広場を目指しましょう！</p>
+        <div class="step-tip">ポイント：到着したら、下の3Dマップで「Spark base」の場所を確認してみてください。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Map Section -->
+  <section id="map" class="section">
+    <div class="section-head">
+      <div class="section-label">3D INTERACTIVE CAMPUS MAP</div>
+      <h2 class="section-title">おすすめスポット 3Dマップ</h2>
+      <p class="section-desc">指やマウスでぐるぐる回して、関学の洋風キャンパスを眺めてみてください。建物や上のボタンをタップすると詳細が見られます。</p>
+    </div>
+
+    <div class="map-wrapper">
+      <div class="spot-tabs" id="spotTabs">
+        <button class="spot-tab active" data-spot="spark">Spark base（推し！）</button>
+        <button class="spot-tab" data-spot="commons">アカデミックコモンズ</button>
+        <button class="spot-tab" data-spot="clock">時計塔・中央芝生</button>
+        <button class="spot-tab" data-spot="gate">正門・バス停</button>
+      </div>
+
+      <div class="map-grid">
+        <div class="canvas-container" id="canvasContainer">
+          <div class="canvas-controls">
+            <button class="ctrl-btn" id="btnOverview">全体俯瞰</button>
+            <button class="ctrl-btn" id="btnFront">正面から</button>
+            <button class="ctrl-btn" id="btnAutoRotate">自動回転 ON/OFF</button>
+          </div>
+          <div class="canvas-hint">ドラッグで回転 ／ ピンチ・スクロールで拡大縮小</div>
+        </div>
+
+        <div class="detail-panel" id="detailPanel">
+          <div>
+            <span class="detail-badge" id="detailBadge">注目スポット</span>
+            <h3 id="detailTitle">Spark base</h3>
+            <div class="detail-catch" id="detailCatch">「やってみたい」を持ってくる場所</div>
+            <p class="detail-body" id="detailBody">
+              「こんなことやってみたいな」「ちょっと気になるな」——そんな小さなワクワクを持ち寄って、仲間や先輩とカタチにしていける特別な拠点です。
+            </p>
+            <ul class="detail-points" id="detailPoints">
+              <li>高校生のアイデアや興味を気軽に話せるオープンな雰囲気</li>
+              <li>新しい挑戦やプロジェクトが生まれるワクワク空間</li>
+              <li>まずは立ち寄って、自分の「好き」を見つけてみよう</li>
+            </ul>
+          </div>
+          <div class="detail-memo" id="detailMemo">
+            ひとことメモ：オープンキャンパスで迷ったら、まずはここから覗いてみるのがおすすめ！
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Message Section -->
+  <section id="message" class="section">
+    <div class="message-box">
+      <h2>今日の「気になる」が、未来のきっかけに。</h2>
+      <p>
+        はじめての大学は少し緊張するかもしれませんが、完璧に決まっていなくても大丈夫。<br>
+        洋風の校舎の空気を感じながら、「ちょっとやってみたいかも」と思う瞬間をぜひ持ち帰ってください。<br>
+        神戸三田キャンパスで、あなたに会えるのを楽しみにしています！
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>関西学院大学 神戸三田キャンパス オープンキャンパス 案内ページ</p>
+  </footer>
+
+  <script>
+    // スポットデータ
+    const SPOTS = {
+      spark: {
+        badge: "MAIN SPOT",
+        title: "Spark base",
+        catch: "「やってみたい」を持ってくる場所",
+        body: "「こんなことやってみたいな」「ちょっと気になるな」——そんな小さなワクワクを持ち寄って、仲間や先輩とカタチにしていける特別な拠点です。",
+        points: [
+          "高校生のアイデアや興味を気軽に話せるオープンな雰囲気",
+          "新しい挑戦やプロジェクトが生まれるワクワク空間",
+          "まずは立ち寄って、自分の「好き」を見つけてみよう"
+        ],
+        memo: "ひとことメモ：オープンキャンパスで一番最初に行ってみてほしい推しスポット！",
+        camPos: { x: 8.5, y: 5.5, z: 7.5 },
+        target: { x: 4.5, y: 1.2, z: -1.5 }
+      },
+      commons: {
+        badge: "LEARNING & MEET",
+        title: "アカデミックコモンズ",
+        catch: "学びと交流が自然につながる場所",
+        body: "学生同士でディスカッションしたり、自分のペースで学んだりと、自由なスタイルで過ごせる人気の共用スペースです。",
+        points: [
+          "グループワークにも個人学習にも使える開放的なつくり",
+          "大学ならではの自由な空気感を体感できる",
+          "先輩学生が実際に過ごしている様子を見学しやすい"
+        ],
+        memo: "ひとことメモ：「Spark base」とあわせて立ち寄ると、大学生活のイメージが一気に広がります。",
+        camPos: { x: -8.5, y: 6.0, z: 7.5 },
+        target: { x: -4.5, y: 1.5, z: -1.5 }
+      },
+      clock: {
+        badge: "LANDMARK",
+        title: "時計塔・中央芝生",
+        catch: "関学らしさあふれるフォトスポット",
+        body: "クリーム色の壁にテラコッタ（赤瓦）の屋根。スパニッシュ・ミッション・スタイルの校舎が並ぶ、キャンパスの象徴的なエリアです。",
+        points: [
+          "青空に映える洋風建築は写真撮影にぴったり",
+          "天気がいい日は芝生を眺めながらひと休み",
+          "Campus全体の中心なので、待ち合わせにも便利"
+        ],
+        memo: "ひとことメモ：ぜひお気に入りの角度を見つけて写真を撮ってみてください。",
+        camPos: { x: 0, y: 6.5, z: 10.5 },
+        target: { x: 0, y: 2.2, z: -5.5 }
+      },
+      gate: {
+        badge: "ACCESS POINT",
+        title: "正門・関西学院前バス停",
+        catch: "新三田駅からの玄関口",
+        body: "JR新三田駅からバスで約12〜15分。バス停を降りるとすぐ目の前に、美しい洋風の校舎が広がります。",
+        points: [
+          "新三田駅から神姫バス1本で到着する安心ルート",
+          "正門を入ってまっすぐ進むと中央の芝生広場",
+          "帰りのバスの時間も軽くチェックしておくと安心"
+        ],
+        memo: "ひとことメモ：ここから右手に進むと Spark base、左手はアカデミックコモンズです。",
+        camPos: { x: 0, y: 5.5, z: 14.5 },
+        target: { x: 0, y: 1.0, z: 6.2 }
+      }
+    };
+
+    const OVERVIEW_CAM = {
+      camPos: { x: 11, y: 11, z: 15 },
+      target: { x: 0, y: 0.8, z: -0.5 }
+    };
+
+    const FRONT_CAM = {
+      camPos: { x: 0, y: 5.5, z: 17 },
+      target: { x: 0, y: 1.5, z: -1 }
+    };
+
+    // UI更新
+    function updateDetail(spotKey) {
+      const data = SPOTS[spotKey];
+      if (!data) return;
+      document.getElementById("detailBadge").textContent = data.badge;
+      document.getElementById("detailTitle").textContent = data.title;
+      document.getElementById("detailCatch").textContent = data.catch;
+      document.getElementById("detailBody").textContent = data.body;
+      const ul = document.getElementById("detailPoints");
+      ul.innerHTML = "";
+      data.points.forEach((pt) => {
+        const li = document.createElement("li");
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+      document.getElementById("detailMemo").textContent = data.memo;
+
+      document.querySelectorAll(".spot-tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.spot === spotKey);
+      });
+    }
+
+    // Three.js セットアップ
+    const container = document.getElementById("canvasContainer");
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0xcde3f5);
+    scene.fog = new THREE.Fog(0xcde3f5, 22, 48);
+
+    const camera = new THREE.PerspectiveCamera(
+      42,
+      container.clientWidth / container.clientHeight,
+      0.1,
+      100
+    );
+    camera.position.set(OVERVIEW_CAM.camPos.x, OVERVIEW_CAM.camPos.y, OVERVIEW_CAM.camPos.z);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    container.appendChild(renderer.domElement);
+
+    const controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+    controls.maxPolarAngle = Math.PI / 2 - 0.06;
+    controls.minDistance = 5;
+    controls.maxDistance = 28;
+    controls.target.set(OVERVIEW_CAM.target.x, OVERVIEW_CAM.target.y, OVERVIEW_CAM.target.z);
+
+    // ライティング
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xe8dfd0, 0.85);
+    scene.add(hemiLight);
+
+    const dirLight = new THREE.DirectionalLight(0xfff6e5, 0.9);
+    dirLight.position.set(12, 18, 12);
+    dirLight.castShadow = true;
+    dirLight.shadow.mapSize.width = 1024;
+    dirLight.shadow.mapSize.height = 1024;
+    dirLight.shadow.camera.near = 2;
+    dirLight.shadow.camera.far = 40;
+    const d = 14;
+    dirLight.shadow.camera.left = -d;
+    dirLight.shadow.camera.right = d;
+    dirLight.shadow.camera.top = d;
+    dirLight.shadow.camera.bottom = -d;
+    scene.add(dirLight);
+
+    // マテリアル
+    const matCream = new THREE.MeshStandardMaterial({ color: 0xf7efe0, roughness: 0.75 });
+    const matRoof = new THREE.MeshStandardMaterial({ color: 0xb84a39, roughness: 0.7 });
+    const matGold = new THREE.MeshStandardMaterial({ color: 0xc69c4d, roughness: 0.4, metalness: 0.3 });
+    const matWindow = new THREE.MeshStandardMaterial({ color: 0x1b4c7a, roughness: 0.3 });
+    const matGrass = new THREE.MeshStandardMaterial({ color: 0x7cb068, roughness: 0.9 });
+    const matPath = new THREE.MeshStandardMaterial({ color: 0xe6dac3, roughness: 0.95 });
+    const matRoad = new THREE.MeshStandardMaterial({ color: 0x6b7075, roughness: 0.9 });
+    const matTrunk = new THREE.MeshStandardMaterial({ color: 0x6e4f35, roughness: 0.9 });
+    const matLeaf = new THREE.MeshStandardMaterial({ color: 0x4b8a44, roughness: 0.85 });
+
+    // 地面
+    const ground = new THREE.Mesh(new THREE.BoxGeometry(36, 0.6, 30), matGrass);
+    ground.position.y = -0.3;
+    ground.receiveShadow = true;
+    scene.add(ground);
+
+    // 歩道・中央広場
+    const pathMain = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.06, 13), matPath);
+    pathMain.position.set(0, 0.03, 0.5);
+    pathMain.receiveShadow = true;
+    scene.add(pathMain);
+
+    const pathCross = new THREE.Mesh(new THREE.BoxGeometry(12, 0.06, 2.2), matPath);
+    pathCross.position.set(0, 0.03, -1.5);
+    pathCross.receiveShadow = true;
+    scene.add(pathCross);
+
+    // 前面道路（バス停側）
+    const road = new THREE.Mesh(new THREE.BoxGeometry(36, 0.05, 3.2), matRoad);
+    road.position.set(0, 0.025, 8.2);
+    road.receiveShadow = true;
+    scene.add(road);
+
+    // クリック対象を格納
+    const interactiveMeshes = [];
+
+    function registerSpot(mesh, spotKey) {
+      mesh.userData.spotKey = spotKey;
+      interactiveMeshes.push(mesh);
+    }
+
+    // 洋風屋根を作るヘルパー
+    function createRoof(w, h, d) {
+      const geo = new THREE.ConeGeometry(Math.max(w, d) * 0.72, h, 4);
+      const mesh = new THREE.Mesh(geo, matRoof);
+      mesh.rotation.y = Math.PI / 4;
+      mesh.scale.set(w / Math.max(w, d), 1, d / Math.max(w, d));
+      mesh.castShadow = true;
+      mesh.receiveShadow = true;
+      return mesh;
+    }
+
+    // 1. 時計塔・本館（スパニッシュ・ミッション・スタイル）
+    const clockGroup = new THREE.Group();
+    clockGroup.position.set(0, 0, -5.5);
+
+    const mainHall = new THREE.Mesh(new THREE.BoxGeometry(9, 3.2, 3.4), matCream);
+    mainHall.position.y = 1.6;
+    mainHall.castShadow = true;
+    mainHall.receiveShadow = true;
+    clockGroup.add(mainHall);
+    registerSpot(mainHall, "clock");
+
+    const mainRoof = createRoof(9.6, 1.4, 4.0);
+    mainRoof.position.y = 3.9;
+    clockGroup.add(mainRoof);
+
+    // 時計塔
+    const tower = new THREE.Mesh(new THREE.BoxGeometry(2.0, 6.2, 2.0), matCream);
+    tower.position.y = 3.1;
+    tower.castShadow = true;
+    clockGroup.add(tower);
+    registerSpot(tower, "clock");
+
+    const towerRoof = createRoof(2.5, 1.6, 2.5);
+    towerRoof.position.y = 7.0;
+    clockGroup.add(towerRoof);
+
+    const clockFace = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.1, 16), matGold);
+    clockFace.rotation.x = Math.PI / 2;
+    clockFace.position.set(0, 5.2, 1.02);
+    clockGroup.add(clockFace);
+
+    // 窓
+    for (let i = -3; i <= 3; i += 1.5) {
+      if (Math.abs(i) < 1) continue;
+      const win = new THREE.Mesh(new THREE.BoxGeometry(0.7, 1.0, 0.12), matWindow);
+      win.position.set(i, 1.8, 1.72);
+      clockGroup.add(win);
+    }
+    scene.add(clockGroup);
+
+    // 2. Spark base（右側・注目スポット）
+    const sparkGroup = new THREE.Group();
+    sparkGroup.position.set(4.5, 0, -1.5);
+
+    const sparkBody = new THREE.Mesh(new THREE.BoxGeometry(3.8, 2.5, 3.0), matCream);
+    sparkBody.position.y = 1.25;
+    sparkBody.castShadow = true;
+    sparkBody.receiveShadow = true;
+    sparkGroup.add(sparkBody);
+    registerSpot(sparkBody, "spark");
+
+    const sparkRoof = createRoof(4.4, 1.2, 3.6);
+    sparkRoof.position.y = 3.1;
+    sparkGroup.add(sparkRoof);
+    registerSpot(sparkRoof, "spark");
+
+    const sparkGlass = new THREE.Mesh(new THREE.BoxGeometry(2.8, 1.4, 0.15), matWindow);
+    sparkGlass.position.set(0, 1.1, 1.52);
+    sparkGroup.add(sparkGlass);
+
+    // 目立つピンマーカー
+    const sparkMarker = new THREE.Mesh(
+      new THREE.OctahedronGeometry(0.42),
+      new THREE.MeshStandardMaterial({ color: 0xe6a119, emissive: 0x6b4700, roughness: 0.3 })
+    );
+    sparkMarker.position.y = 4.4;
+    sparkGroup.add(sparkMarker);
+    registerSpot(sparkMarker, "spark");
+    scene.add(sparkGroup);
+
+    // 3. アカデミックコモンズ（左側）
+    const commonsGroup = new THREE.Group();
+    commonsGroup.position.set(-4.5, 0, -1.5);
+
+    const commonsBody = new THREE.Mesh(new THREE.BoxGeometry(4.2, 2.8, 3.4), matCream);
+    commonsBody.position.y = 1.4;
+    commonsBody.castShadow = true;
+    commonsBody.receiveShadow = true;
+    commonsGroup.add(commonsBody);
+    registerSpot(commonsBody, "commons");
+
+    const commonsRoof = createRoof(4.8, 1.3, 4.0);
+    commonsRoof.position.y = 3.45;
+    commonsGroup.add(commonsRoof);
+    registerSpot(commonsRoof, "commons");
+
+    const commonsWin1 = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.8, 0.12), matWindow);
+    commonsWin1.position.set(0, 1.9, 1.72);
+    commonsGroup.add(commonsWin1);
+
+    const commonsWin2 = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.8, 0.12), matWindow);
+    commonsWin2.position.set(0, 0.8, 1.72);
+    commonsGroup.add(commonsWin2);
+    scene.add(commonsGroup);
+
+    // 4. 正門・バス停
+    const gateGroup = new THREE.Group();
+    gateGroup.position.set(0, 0, 6.2);
+
+    const pillarL = new THREE.Mesh(new THREE.BoxGeometry(0.7, 2.2, 0.7), matCream);
+    pillarL.position.set(-1.9, 1.1, 0);
+    pillarL.castShadow = true;
+    gateGroup.add(pillarL);
+    registerSpot(pillarL, "gate");
+
+    const pillarR = new THREE.Mesh(new THREE.BoxGeometry(0.7, 2.2, 0.7), matCream);
+    pillarR.position.set(1.9, 1.1, 0);
+    pillarR.castShadow = true;
+    gateGroup.add(pillarR);
+    registerSpot(pillarR, "gate");
+
+    const capL = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.25, 0.85), matRoof);
+    capL.position.set(-1.9, 2.3, 0);
+    gateGroup.add(capL);
+
+    const capR = new THREE.Mesh(new THREE.BoxGeometry(0.85, 0.25, 0.85), matRoof);
+    capR.position.set(1.9, 2.3, 0);
+    gateGroup.add(capR);
+
+    // バス停の看板＆ミニバス
+    const bus = new THREE.Mesh(
+      new THREE.BoxGeometry(2.6, 1.0, 0.9),
+      new THREE.MeshStandardMaterial({ color: 0xf4a236, roughness: 0.4 })
+    );
+    bus.position.set(-3.2, 0.6, 1.8);
+    bus.castShadow = true;
+    gateGroup.add(bus);
+    registerSpot(bus, "gate");
+    scene.add(gateGroup);
+
+    // 木々を配置
+    function addTree(x, z, scale = 1) {
+      const tree = new THREE.Group();
+      const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 0.9, 8), matTrunk);
+      trunk.position.y = 0.45;
+      trunk.castShadow = true;
+      tree.add(trunk);
+
+      const leaves = new THREE.Mesh(new THREE.DodecahedronGeometry(0.68, 0), matLeaf);
+      leaves.position.y = 1.3;
+      leaves.castShadow = true;
+      tree.add(leaves);
+
+      tree.position.set(x, 0, z);
+      tree.scale.setScalar(scale);
+      scene.add(tree);
+    }
+
+    const treeCoords = [
+      [-8.5, -5.5, 1.1], [8.5, -5.5, 1.0],
+      [-7.8, 3.2, 0.95], [7.8, 3.2, 1.05],
+      [-3.0, 2.6, 0.8], [3.0, 2.6, 0.85],
+      [-8.2, -0.5, 1.0], [8.2, -0.5, 0.9]
+    ];
+    treeCoords.forEach(([x, z, s]) => addTree(x, z, s));
+
+    // カメラスムーズ移動
+    let targetCamPos = null;
+    let targetLookAt = null;
+    let autoRotate = false;
+
+    function flyTo(camPos, lookAt) {
+      targetCamPos = new THREE.Vector3(camPos.x, camPos.y, camPos.z);
+      targetLookAt = new THREE.Vector3(lookAt.x, lookAt.y, lookAt.z);
+    }
+
+    function selectSpot(spotKey) {
+      updateDetail(spotKey);
+      const data = SPOTS[spotKey];
+      if (data) {
+        autoRotate = false;
+        flyTo(data.camPos, data.target);
+      }
+    }
+
+    // タブクリック
+    document.querySelectorAll(".spot-tab").forEach((btn) => {
+      btn.addEventListener("click", () => selectSpot(btn.dataset.spot));
+    });
+
+    // コントロールボタン
+    document.getElementById("btnOverview").addEventListener("click", () => {
+      flyTo(OVERVIEW_CAM.camPos, OVERVIEW_CAM.target);
+    });
+    document.getElementById("btnFront").addEventListener("click", () => {
+      flyTo(FRONT_CAM.camPos, FRONT_CAM.target);
+    });
+    document.getElementById("btnAutoRotate").addEventListener("click", () => {
+      autoRotate = !autoRotate;
+    });
+
+    // 3D建物クリック判定（Raycaster）
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let pointerDownPos = { x: 0, y: 0 };
+
+    renderer.domElement.addEventListener("pointerdown", (e) => {
+      pointerDownPos = { x: e.clientX, y: e.clientY };
+      targetCamPos = null;
+      targetLookAt = null;
+    });
+
+    renderer.domElement.addEventListener("pointerup", (e) => {
+      const dist = Math.hypot(e.clientX - pointerDownPos.x, e.clientY - pointerDownPos.y);
+      if (dist > 6) return; // ドラッグ操作は無視
+
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(interactiveMeshes, false);
+      if (hits.length > 0 && hits[0].object.userData.spotKey) {
+        selectSpot(hits[0].object.userData.spotKey);
+      }
+    });
+
+    // リサイズ対応
+    window.addEventListener("resize", () => {
+      const w = container.clientWidth;
+      const h = container.clientHeight;
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      renderer.setSize(w, h);
+    });
+
+    // アニメーションループ
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const t = clock.getElapsedTime();
+
+      // Spark baseマーカーのふわふわ回転
+      sparkMarker.rotation.y = t * 1.6;
+      sparkMarker.position.y = 4.4 + Math.sin(t * 2.5) * 0.2;
+
+      if (targetCamPos && targetLookAt) {
+        camera.position.lerp(targetCamPos, 0.06);
+        controls.target.lerp(targetLookAt, 0.06);
+        if (camera.position.distanceTo(targetCamPos) < 0.08) {
+          targetCamPos = null;
+          targetLookAt = null;
+        }
+      }
+
+      controls.autoRotate = autoRotate;
+      controls.autoRotateSpeed = 1.2;
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    animate();
+  </script>
+</body>
+</html>
